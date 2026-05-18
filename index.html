@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Top Hose | Comércio de Mangueiras</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background:#f4f6fb;
+      color:#222;
+      line-height:1.6;
+    }
+
+    header{
+      background:linear-gradient(135deg,#3727b3,#5b47ff);
+      color:white;
+      padding:60px 20px;
+    }
+
+    .container{
+      max-width:1200px;
+      margin:auto;
+      padding:0 20px;
+    }
+
+    .hero{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:40px;
+      flex-wrap:wrap;
+    }
+
+    .hero-text{
+      flex:1;
+      min-width:280px;
+    }
+
+    .hero-text h1{
+      font-size:55px;
+      margin-bottom:10px;
+    }
+
+    .hero-text p{
+      font-size:18px;
+      opacity:0.95;
+      margin-bottom:25px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 26px;
+      background:#25d366;
+      color:white;
+      text-decoration:none;
+      border-radius:10px;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      transform:translateY(-3px);
+      background:#1ebe5d;
+    }
+
+    .hero-card{
+      background:white;
+      color:#222;
+      padding:10px;
+      border-radius:18px;
+      width:320px;
+      box-shadow:0 10px 30px rgba(0,0,0,0.15);
+    }
+
+    .hero-card h3{
+      margin-bottom:15px;
+      color:#3727b3;
+    }
+
+    section{
+      padding:70px 0;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .section-title h2{
+      font-size:38px;
+      color:#3727b3;
+    }
+
+    .section-title p{
+      color:#666;
+    }
+
+    .products{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+    }
+
+    .product-card{
+      background:white;
+      border-radius:18px;
+      overflow:hidden;
+      box-shadow:0 5px 18px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .product-card:hover{
+      transform:translateY(-8px);
+    }
+
+    .product-image{
+      height:220px;
+      background:#ddd;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-size:60px;
+    }
+
+    .product-content{
+      padding:22px;
+    }
+
+    .product-content h3{
+      margin-bottom:10px;
+      color:#222;
+    }
+
+    .product-content p{
+      color:#666;
+      font-size:15px;
+      margin-bottom:18px;
+    }
+
+    .contact-box{
+      background:white;
+      padding:40px;
+      border-radius:20px;
+      box-shadow:0 5px 20px rgba(0,0,0,0.08);
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:40px;
+    }
+
+    .contact-box h3{
+      margin-bottom:20px;
+      color:#3727b3;
+    }
+
+    .contact-box p{
+      margin-bottom:12px;
+    }
+
+    iframe{
+      width:100%;
+      height:300px;
+      border:none;
+      border-radius:15px;
+    }
+
+    footer{
+      background:#1d1d1d;
+      color:white;
+      text-align:center;
+      padding:30px 20px;
+      margin-top:60px;
+    }
+
+    @media(max-width:900px){
+
+      .hero-text h1{
+        font-size:40px;
+      }
+
+      .contact-box{
+        grid-template-columns:1fr;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container hero">
+
+      <div class="hero-text">
+        <h1>TOP HOSE</h1>
+
+        <p>
+          Especialistas em mangueiras, conexões e acessórios hidráulicos.
+          Qualidade, confiança e atendimento rápido no Rio de Janeiro.
+        </p>
+
+        <a class="btn" href="https://wa.me/5521964137500" target="_blank">
+          Chamar no WhatsApp
+        </a>
+      </div>
+
+      <div class="hero-card">
+        <h3>Contato Rápido</h3>
+
+        <p><strong>Paulo</strong></p>
+
+        <p>📞 (21) 96413-7500</p>
+
+        <br>
+
+        <p><strong>Jane</strong></p>
+
+        <p>📞 (21) 96555-0074</p>
+
+        <p></p>
+        
+        <br>
+
+        <p><strong>E-Mail</strong></p>
+        <p style="display:flex; align-items:center; gap:4px; margin-bottom:12px;">
+  <span>✉</span>
+  <span>tophosemangueiras@gmail.com</span>
+</p>
+      </div>
+
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Nossos Produtos</h2>
+        <p>Confira alguns produtos comercializados pela Top Hose</p>
+      </div>
+
+      <div class="products">
+
+        <div class="product-card">
+          <div class="product-image">🛠</div>
+
+          <div class="product-content">
+            <h3>Mangueiras Hidráulicas</h3>
+
+            <p>
+              Mangueiras de alta pressão para aplicações industriais,
+              automotivas e hidráulicas.
+            </p>
+
+            <a class="btn" href="https://wa.me/5521964137500">
+              Solicitar Orçamento
+            </a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">⚙</div>
+
+          <div class="product-content">
+            <h3>Conexões</h3>
+
+            <p>
+              Grande variedade de conexões e adaptadores
+              para sistemas hidráulicos.
+            </p>
+
+            <a class="btn" href="https://wa.me/5521964137500">
+              Solicitar Orçamento
+            </a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">🔩</div>
+
+          <div class="product-content">
+            <h3>Acessórios Industriais</h3>
+
+            <p>
+              Peças e acessórios para manutenção
+              e instalações industriais.
+            </p>
+
+            <a class="btn" href="https://wa.me/5521964137500">
+              Solicitar Orçamento
+            </a>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-image">🚚</div>
+
+          <div class="product-content">
+            <h3>Atendimento Rápido</h3>
+
+            <p>
+              Suporte especializado para empresas,
+              oficinas e clientes em geral.
+            </p>
+
+            <a class="btn" href="https://wa.me/5521964137500">
+              Entrar em Contato
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+
+      <div class="section-title">
+        <h2>Contato</h2>
+        <p>Fale conosco ou visite nossa loja</p>
+      </div>
+
+      <div class="contact-box">
+
+        <div>
+          <h3>Informações</h3>
+
+          <p><strong>Empresa:</strong> Top Hose Comércio de Mangueiras Ltda.</p>
+
+          <p><strong>Responsável:</strong> Paulo</p>
+
+          <p><strong>WhatsApp:</strong> (21) 96413-7500 / (21) 96555-0074 </p>
+
+           <!--<p><strong>Telefone:</strong> 2562-0847 / 2564-9043</p> quando voltar a atividade, ativa o código.-->
+
+          <p><strong>E-mail:</strong> tophosemangueiras@gmail.com</p>
+
+          <p>
+            <strong>Endereço:</strong><br>
+            Rua Jequiriçá, 700 - LJ D - Penha<br>
+            Rio de Janeiro - RJ<br>
+            CEP: 21020-350
+          </p>
+
+          <br>
+
+          <a class="btn" href="https://wa.me/5521964137500">
+            Atendimento via WhatsApp
+          </a>
+        </div>
+
+        <div>
+          <iframe 
+            src="https://maps.google.com/maps?q=Rua%20Jequiri%C3%A7%C3%A1%20700%20Penha%20RJ&t=&z=15&ie=UTF8&iwloc=&output=embed">
+          </iframe>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 TOP HOSE - Comércio de Mangueiras Ltda.<br>
+    Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
